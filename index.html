@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Royal Feast - Home</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <style>
+    .hero {
+      height: 90vh;
+      background: url("https://images.unsplash.com/photo-1540189549336-e6e99c3679fe") center/cover no-repeat;
+      position: relative;
+    }
+    .hero-overlay {
+      background: rgba(0, 0, 0, 0.65);
+      height: 100%;
+      padding: 20px;
+    }
+    .card img {
+      height: 250px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Royal Feast</a>
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="reservations.html">Reservations</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <header class="hero d-flex align-items-center text-center text-light">
+    <div class="hero-overlay w-100 d-flex align-items-center justify-content-center flex-column">
+      <h1 class="display-4 fw-bold">Royal Feast</h1>
+      <p class="lead">Where flavor meets luxury.</p>
+      <a class="btn btn-warning btn-lg" href="menu.html">Explore Menu</a>
+    </div>
+  </header>
+
+  <!-- Featured Dishes -->
+  <section class="container py-5">
+    <h2 class="text-center mb-4 fw-bold">Featured Dishes</h2>
+    <div class="row g-4">
+
+      <!-- STEAK -->
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1604908177522-040b5d32f3c3" class="card-img-top" alt="Steak">
+          <div class="card-body">
+            <h5 class="card-title">Premium Steak</h5>
+            <p class="card-text">Grilled to perfection with rosemary butter.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- PASTA -->
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e" class="card-img-top" alt="Pasta">
+          <div class="card-body">
+            <h5 class="card-title">Italian Pasta</h5>
+            <p class="card-text">Creamy sauce and fresh herbs.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BURGER -->
+      <div class="col-md-4">
+        <div class="card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" class="card-img-top" alt="Burger">
+          <div class="card-body">
+            <h5 class="card-title">Royal Burger</h5>
+            <p class="card-text">Beef patty, aged cheddar, house sauce.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-dark text-light text-center py-3">
+    © 2025 Royal Feast
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
